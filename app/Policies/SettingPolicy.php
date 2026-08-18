@@ -1,0 +1,45 @@
+<?php
+
+namespace App\Policies;
+
+use App\Models\Setting;
+use App\Models\User;
+
+class SettingPolicy
+{
+
+    public function viewAny(User $user): bool
+    {
+        return $user->hasRole('Administrator');
+    }
+
+    public function view(User $user, Setting $model): bool
+    {
+        return $user->hasRole('Administrator');
+    }
+
+    public function create(User $user): bool
+    {
+        return $user->hasRole('Administrator');
+    }
+
+    public function update(User $user, Setting $model): bool
+    {
+        return $user->hasRole('Administrator');
+    }
+
+    public function delete(User $user, Setting $model): bool
+    {
+        return $user->hasRole('Administrator');
+    }
+
+    public function restore(User $user, Setting $model): bool
+    {
+        return $user->hasRole('Administrator');
+    }
+
+    public function forceDelete(User $user, Setting $model): bool
+    {
+        return $user->hasRole('Administrator');
+    }
+}

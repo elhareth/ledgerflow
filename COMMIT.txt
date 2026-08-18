@@ -1,0 +1,12 @@
+Complete MVP for LedgerFlow (inventory & invoicing)
+    
+  - Implemented bilingual UI (Arabic/English) with RTL support via Filament v3.
+  - Enforced strict financial arithmetic precision using bcmath.
+  - Implemented append-only stock movement ledger.
+  - Hardened system with pessimistic locking (lockForUpdate) to prevent race conditions.
+  - Standardized REST API endpoints using Laravel Sanctum and Resource collections.
+  - Configured robust RBAC using Spatie Laravel Permission.
+  - Finalized professional, production-grade technical documentation (README.md and README-AR.md).
+  - Secured all Dashboard widgets with explicitly defined authorization policies.
+  - Updated project metadata and assigned MIT license.
+
